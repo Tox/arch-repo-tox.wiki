@@ -1,6 +1,5 @@
 Welcome to the arch-repo-tox wiki!
 
-@GrayHatter & @urras
 
 ##TODO:
 * Verify PKGBUILDs and after doing so move them out of ``unverified`` dir; e.g. ``cd unverified && git mv $project ../``
